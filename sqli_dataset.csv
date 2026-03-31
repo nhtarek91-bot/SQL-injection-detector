@@ -1,0 +1,20 @@
+query,label
+SELECT * FROM users WHERE id=1,0
+SELECT name FROM products,0
+SELECT email FROM customers WHERE id=5,0
+admin,0
+login123,0
+search_item,0
+product_id=5,0
+username=john,0
+' OR '1'='1,1
+' OR 1=1 --,1
+admin' --,1
+' UNION SELECT password FROM users,1
+' OR 'a'='a,1
+' OR ''=',1
+1 OR 1=1,1
+admin' OR '1'='1,1
+' OR 'x'='x,1
+UNION SELECT NULL,1
+' UNION SELECT password FROM users,1
